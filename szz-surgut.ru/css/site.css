@@ -264,6 +264,21 @@ form.req .note{font-size:13px;color:var(--mute);margin:0}
 .lg i.s{background:#c2410c}.lg i.z{width:22px;height:0;border-radius:0;border-top:2px dashed var(--ink);background:none}
 @media (max-width:640px){.pin{font-size:10px;padding:5px 8px 5px 6px;gap:5px}.pin i{width:8px;height:8px;box-shadow:0 0 0 2px #d9efcc}.aerial figcaption{position:static;max-width:none;border-radius:0;background:var(--gl)}}
 
+/* рамка-подсказка «Как выбрать документ» на главной (вариант А) */
+.guide{display:grid;grid-template-columns:44px 1fr auto;gap:18px;align-items:center;margin:22px 0 6px;padding:22px 24px;border:2px solid var(--g);border-radius:18px;background:var(--gl)}
+.guide>i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;align-self:start}
+.guide>i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2}
+.guide b{display:block;font-size:19px;margin-bottom:10px}
+.guide ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guide li{display:flex;gap:10px;align-items:center;font-size:16px}
+.guide li span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;border:1.5px solid var(--g);color:var(--g2);font-weight:700;font-size:14px;flex:none}
+.guide .btn{white-space:nowrap}
+.guide-down{display:flex;align-items:center;gap:8px;color:var(--g2);font-weight:600;margin:18px 0 4px}
+.guide-down svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;animation:gdB 1.6s ease-in-out infinite}
+@keyframes gdB{50%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.guide-down svg{animation:none}}
+@media (max-width:900px){.guide{grid-template-columns:44px 1fr}.guide .btn{grid-column:1/-1;justify-content:center}}
+@media (max-width:640px){.guide{grid-template-columns:1fr;padding:18px}.guide>i{display:none}}
 .intro .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,64px);align-items:start;padding-top:clamp(16px,2vw,28px);padding-bottom:clamp(40px,5vw,64px)}
 .intro h1{margin:8px 0 14px}
 .intro .note{font-size:14px;color:var(--mute);margin:14px 0 0}
